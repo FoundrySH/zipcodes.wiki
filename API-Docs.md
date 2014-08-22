@@ -15,3 +15,14 @@ The response is a JSON object with the latitude, longitude and requested zip cod
 ```
 
 Invalid zip codes, or zip codes not stored in the database return status code 404.
+
+__JSONP__
+
+The API supports JSONP.
+
+```
+$.getJSON('http://ziplocate.us/api/v1/80302?callback=?', function(data) {
+    console.log(data.lat);
+    console.log(data.lng);
+});
+```
