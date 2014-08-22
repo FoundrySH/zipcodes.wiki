@@ -1,5 +1,3 @@
-### API Docs
-
 The API is quite simple:
 
 ```
