@@ -1,3 +1,5 @@
+__Geocoding__
+
 The API is quite simple:
 
 ```
