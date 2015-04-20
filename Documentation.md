@@ -20,7 +20,9 @@ Experimental support for reverse geocoding. Pass the latitude and longitude of a
 
 ```
 GET http://ziplocate.us/api/v1/reverse/<lat>,<lng>
+```
 
+```
 {
   "lat": 40.0218407798957, 
   "lng": -105.285698075852, 
