@@ -14,6 +14,20 @@ The response is a JSON object with the latitude, longitude and requested zip cod
 }
 ```
 
+__Reverse Geocoding__
+
+Experimental support for reverse geocoding. Pass the latitude and longitude of a point to retrieve it's zip code.
+
+```
+GET http://ziplocate.us/api/v1/reverse/40.02,-105.28
+
+{
+  "lat": 40.0218407798957, 
+  "lng": -105.285698075852, 
+  "zip": "80302"
+}
+```
+
 Invalid zip codes, or zip codes not stored in the database return status code 404.
 
 __HTTPS__
